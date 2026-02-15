@@ -1,0 +1,5 @@
+{
+  "name": "AcadeMate",
+  "description": "A comprehensive Student-Teacher-Admin portal simulating a Django backend with a React frontend. Features role-based dashboards, academic analytics, assignment handling, and event management.",
+  "requestFramePermissions": []
+}

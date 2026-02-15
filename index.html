@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AcadeMate Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              slate: {
+                50: 'var(--color-slate-50)',
+                100: 'var(--color-slate-100)',
+                200: 'var(--color-slate-200)',
+                300: 'var(--color-slate-300)',
+                400: 'var(--color-slate-400)',
+                500: 'var(--color-slate-500)',
+                600: 'var(--color-slate-600)',
+                700: 'var(--color-slate-700)',
+                800: 'var(--color-slate-800)',
+                900: 'var(--color-slate-900)',
+                950: 'var(--color-slate-950)',
+              },
+              blue: {
+                50: 'var(--color-blue-50)',
+                100: 'var(--color-blue-100)',
+                200: 'var(--color-blue-200)',
+                300: 'var(--color-blue-300)',
+                400: 'var(--color-blue-400)',
+                500: 'var(--color-blue-500)',
+                600: 'var(--color-blue-600)',
+                700: 'var(--color-blue-700)',
+                800: 'var(--color-blue-800)',
+                900: 'var(--color-blue-900)',
+                950: 'var(--color-blue-950)',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        /* Light Theme - Premium Blue + White Palette */
+        
+        /* Surfaces */
+        --color-slate-50: #F7F9FC;   /* Main Page Background */
+        --color-slate-100: #F0F4FA;  /* Section Boxes / Secondary Backgrounds */
+        --color-slate-200: #E2E8F0;  /* Soft Borders */
+        --color-slate-300: #CBD5E1;
+        
+        /* Typography & Icons */
+        --color-slate-400: #94A3B8;  /* Muted Icons */
+        --color-slate-500: #6B7A8F;  /* Secondary Text */
+        --color-slate-600: #475569;
+        --color-slate-700: #334155;
+        --color-slate-800: #1A2B4C;  /* Primary Text (Deep Navy) */
+        --color-slate-900: #0F172A;  /* Headings / Strong Text */
+        --color-slate-950: #020617;
+
+        /* Primary Brand Colors (Blue) */
+        --color-blue-50: #EFF6FF;    /* Active Item Background */
+        --color-blue-100: #DBEAFE;
+        --color-blue-200: #BFDBFE;
+        --color-blue-300: #93C5FD;
+        --color-blue-400: #60A5FA;
+        --color-blue-500: #3B82F6;   /* Focus Rings */
+        --color-blue-600: #2563EB;   /* Primary Buttons / Accents */
+        --color-blue-700: #1D4ED8;   /* Hover States */
+        --color-blue-800: #1E40AF;
+        --color-blue-900: #1E3A8A;
+        --color-blue-950: #172554;
+      }
+
+      /* Dark Theme Override */
+      html.dark :root {
+        --color-slate-50: #0F172A;
+        --color-slate-100: #1E293B;
+        --color-slate-200: #334155;
+        --color-slate-300: #475569;
+        --color-slate-400: #94A3B8;
+        --color-slate-500: #64748B;
+        --color-slate-600: #94A3B8;
+        --color-slate-700: #CBD5E1;
+        --color-slate-800: #E2E8F0;
+        --color-slate-900: #F1F5F9;
+        --color-slate-950: #020617;
+
+        --color-blue-50: #172554;
+        --color-blue-600: #3B82F6;
+        --color-blue-700: #2563EB;
+      }
+
+      body { font-family: 'Inter', sans-serif; }
+
+      /* Smooth Theme Transitions */
+      *, *::before, *::after {
+        transition-property: background-color, border-color, color, fill, stroke, box-shadow;
+        transition-duration: 200ms;
+        transition-timing-function: ease-out;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "recharts": "https://aistudiocdn.com/recharts@^3.4.1",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6",
+    "zustand/": "https://aistudiocdn.com/zustand@^5.0.8/",
+    "zustand": "https://aistudiocdn.com/zustand@^5.0.8",
+    "react-hook-form": "https://aistudiocdn.com/react-hook-form@^7.66.1",
+    "@hookform/resolvers/": "https://aistudiocdn.com/@hookform/resolvers@^5.2.2/",
+    "zod": "https://aistudiocdn.com/zod@^4.1.12",
+    "dayjs": "https://aistudiocdn.com/dayjs@^1.11.10",
+    "dayjs/": "https://aistudiocdn.com/dayjs@^1.11.19/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
